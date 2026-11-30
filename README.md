@@ -422,6 +422,6 @@ def test_add_note_reprompts_empty_text(ctx, answers):
 
 | Роль | Учасник |
 |---|---|
-| Team Lead | _TBD_ |
-| Scrum Master | _TBD_ |
-| Developer | _TBD_ |
+| Team Lead | Nataliia Shkarovska |
+| Product Manager | Inna Fursa |
+| Developer / Tests | Artem Maltsev |
